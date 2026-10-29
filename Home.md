@@ -37,8 +37,8 @@ Ao iniciar o programa, será exibido um menu com as seguintes opções:
 O usuário deverá selecionar a opção desejada e seguir as instruções apresentadas no terminal.
 
 ## ✅ Requisitos funcionais
-- RF01: O sistema deve permitir adicionar produtos. [Issue #1](https://github.com/JoaoVitor0112/produtos/issues/2)
-- RF02: O sistema deve exibir os produtos cadastrados.
+- RF01: O sistema deve permitir adicionar produtos. [Issue #1]()
+- RF02: O sistema deve exibir os produtos cadastrados. {Issue #2](https://github.com/JoaoVitor0112/produtos/issues/2)
 - RF03: O sistema deve permitir remover produtos existentes.
 - RF04: O sistema deve permitir finalizar o programa pelo terminal.
 - RF05: O sistema deve informar quando não houver produtos cadastrados ou quando uma operação não puder ser concluída.
