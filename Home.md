@@ -39,7 +39,7 @@ O usuário deverá selecionar a opção desejada e seguir as instruções aprese
 ## ✅ Requisitos funcionais
 - RF01: O sistema deve permitir adicionar produtos. [Issue #1](https://github.com/JoaoVitor0112/produtos/issues/1)
 - RF02: O sistema deve exibir os produtos cadastrados. [Issue #2](https://github.com/JoaoVitor0112/produtos/issues/2)
-- RF03: O sistema deve permitir remover produtos existentes. [Issue #3]()
+- RF03: O sistema deve permitir remover produtos existentes. [Issue #3](https://github.com/JoaoVitor0112/produtos/issues/3)
 - RF04: O sistema deve permitir finalizar o programa pelo terminal. [Issue #4]()
 
 ## 📁 Estrutura sugerida
